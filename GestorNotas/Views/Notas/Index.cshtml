@@ -1,0 +1,84 @@
+﻿@* Indicamos que el modelo es una colección de objetos anónimos (usando dynamic) *@
+@model IEnumerable<dynamic>
+
+@{
+    ViewData["Title"] = "Gestor de Notas";
+}
+
+<div class="container mt-4">
+    <h1>Gestor de Notas 📝</h1>
+
+    <p class="mb-4">
+        <a asp-action="Crear" class="btn btn-primary">Crear Nueva Nota</a>
+    </p>
+
+    @* --- Formulario de Búsqueda y Filtro con estilo de tarjeta --- *@
+    <div class="card mb-4 shadow-sm">
+        <div class="card-header bg-light">
+            <h5 class="mb-0">Filtros y Búsqueda</h5>
+        </div>
+        <div class="card-body">
+            <form asp-controller="Notas" asp-action="Index" method="get">
+                <div class="row g-3 align-items-end">
+                    @* g-3 es para el espaciado entre columnas *@
+                    @* Campo de Búsqueda de Texto *@
+                    <div class="col-md-5">
+                        <label for="query" class="form-label visually-hidden">Buscar</label>
+                        <input type="text" name="query" value="@ViewBag.Query" class="form-control" placeholder="Buscar por título o contenido..." />
+                    </div>
+
+                    @* DropDownList para Categoría *@
+                    <div class="col-md-4">
+                        <label for="categoriaId" class="form-label visually-hidden">Categoría</label>
+                        <select name="categoriaId" class="form-control">
+                            <option value="">-- Todas las Categorías --</option>
+                            @foreach (var categoria in (List<GestorNotas.Models.Categoria>)ViewBag.Categorias)
+                            {
+                                <option value="@categoria.Id" selected="@(categoria.Id.Equals(ViewBag.CategoriaSeleccionada) ? "selected" : null)">
+                                    @categoria.Nombre
+                                </option>
+                            }
+                        </select>
+                    </div>
+
+                    @* Botones *@
+                    <div class="col-md-3 d-flex justify-content-end">
+                        <button type="submit" class="btn btn-info me-2">Buscar</button>
+                        <a asp-controller="Notas" asp-action="Index" class="btn btn-secondary">Limpiar</a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    @* --- Tabla de Listado con estilo rayado --- *@
+    <div class="table-responsive">
+        <table class="table table-striped table-hover shadow-sm">
+            <thead class="table-dark">
+                <tr>
+                    <th>Título</th>
+                    <th>Contenido</th>
+                    <th>Categoría</th>
+                    <th>Fecha de Creación</th>
+                    <th class="text-center">Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td class="fw-bold">@item.Nota.Titulo</td>
+                        <td>@((item.Nota.Contenido.Length > 50) ? item.Nota.Contenido.Substring(0, 50) + "..." : item.Nota.Contenido)</td>
+                        <td><span class="badge bg-secondary">@item.CategoriaNombre</span></td>
+                        <td>@item.Nota.FechaCreacion.ToShortDateString()</td>
+                        <td class="text-center">
+                            <a asp-action="Editar" asp-route-id="@item.Nota.Id" class="btn btn-sm btn-warning me-1">Editar</a>
+                            <a asp-action="Eliminar" asp-route-id="@item.Nota.Id" class="btn btn-sm btn-danger">Eliminar</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+</div>

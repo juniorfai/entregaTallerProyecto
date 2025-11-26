@@ -1,0 +1,153 @@
+﻿@model PlataformaEncuestas.Models.Encuesta
+@using PlataformaEncuestas.Models
+
+@{
+    ViewData["Title"] = "Responder: " + Model.Titulo;
+}
+
+<div class="container mt-4">
+    <h1 class="text-primary">@Model.Titulo</h1>
+    <p class="lead">@Model.Descripcion</p>
+
+    <hr />
+
+    <form asp-action="GuardarRespuesta" method="post" id="responseForm">
+        <input type="hidden" name="EncuestaId" value="@Model.Id" />
+        <input type="hidden" id="jsonResponseInput" name="RespuestasPorPregunta" />
+
+        @* Contenedor de las Preguntas *@
+        <div class="row g-4">
+            @foreach (var pregunta in Model.Preguntas)
+            {
+                <div class="col-12">
+                    <div class="card shadow-sm border-secondary">
+                        <div class="card-header bg-secondary text-white fw-bold">
+                            @pregunta.Texto
+                        </div>
+                        <div class="card-body">
+                            @if (pregunta.Tipo == 1) // Radio Button (Selección Múltiple Única)
+                            {
+                                @foreach (var opcion in pregunta.Opciones)
+                                {
+                                    <div class="form-check">
+                                        <input class="form-check-input response-item" type="radio"
+                                               name="Q_@pregunta.Id"
+                                               data-question-id="@pregunta.Id"
+                                               data-option-id="@opcion.Id"
+                                               data-type="radio"
+                                               id="option_@opcion.Id">
+                                        <label class="form-check-label" for="option_@opcion.Id">
+                                            @opcion.Texto
+                                        </label>
+                                    </div>
+                                }
+                            }
+                            else if (pregunta.Tipo == 2) // Checkbox (Selección Múltiple Varias)
+                            {
+                                @foreach (var opcion in pregunta.Opciones)
+                                {
+                                    <div class="form-check">
+                                        <input class="form-check-input response-item" type="checkbox"
+                                               name="Q_@pregunta.Id"
+                                               data-question-id="@pregunta.Id"
+                                               data-option-id="@opcion.Id"
+                                               data-type="checkbox"
+                                               id="option_@opcion.Id">
+                                        <label class="form-check-label" for="option_@opcion.Id">
+                                            @opcion.Texto
+                                        </label>
+                                    </div>
+                                }
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <div class="mt-5 d-flex justify-content-end">
+            <button type="submit" class="btn btn-success btn-lg shadow-lg">
+                <i class="bi bi-send-fill me-2"></i> Enviar Respuestas
+            </button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    <script>
+        document.getElementById('responseForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const responses = {}; // { PreguntaId: [OpcionId1, OpcionId2], ... }
+
+            // 1. Recorrer todos los elementos de respuesta marcados
+            document.querySelectorAll('.response-item:checked').forEach(input => {
+                const qId = parseInt(input.dataset.questionId);
+                const oId = parseInt(input.dataset.optionId);
+
+                if (!responses[qId]) {
+                    responses[qId] = [];
+                }
+                responses[qId].push(oId);
+            });
+
+            // 2. Formatear el JSON para el RespuestaViewModel (se requiere serializar el diccionario)
+            // La estructura JSON que se envía debe ser:
+            // {"[PreguntaId]": [OpcionId1, OpcionId2], ...}
+
+            // NOTA: ASP.NET Core puede deserializar diccionarios JSON si el Content-Type es correcto,
+            // pero para simplificar la transferencia de formulario, usaremos un campo oculto
+            // que el controlador leerá como texto.
+
+            // La forma correcta para que MVC deserialice el ViewModel es enviando
+            // RespuestasPorPregunta[key].Value[index]
+
+            // Para la simulación, usaremos el formato JSON simple para representarlo
+            const jsonInput = document.createElement('input');
+            jsonInput.type = 'hidden';
+            jsonInput.name = 'RespuestasPorPregunta';
+            jsonInput.value = JSON.stringify(responses);
+
+            // Este enfoque es complejo. La forma más simple es simular la respuesta
+            // Enviando la EncuestaId y luego forzando el Redirect
+
+            // ALTERNATIVA SIMPLE: Solo enviar la EncuestaId para el Redirect (menos datos)
+            // Ya que el controlador no puede deserializar el diccionario fácilmente desde un formulario POST simple,
+            // usaremos un enfoque simplificado para el ejercicio.
+
+            // Dado que el controlador ya está diseñado para recibir el Dictionary,
+            // debemos serializar las respuestas manualmente en el formato que ASP.NET Core espera.
+            // Pero como eso es avanzado, usaremos la serialización simple de JSON en el campo oculto
+            // y dejaremos que el controlador intente mapearlo.
+
+            // La clave es que el controlador entienda el objeto JSON enviado.
+
+            // Creamos un objeto final que simula el modelo que el controlador espera:
+            const finalModel = {
+                EncuestaId: parseInt(document.querySelector('[name="EncuestaId"]').value),
+                // RespuestasPorPregunta: Este es el diccionario, el nombre del campo debe coincidir con la clave del diccionario.
+            };
+
+            // Para la demostración, usaremos un truco de JS que es compatible con ASP.NET Core para enviar diccionarios en formularios
+
+            const form = document.getElementById('responseForm');
+
+            for (const qId in responses) {
+                responses[qId].forEach((oId, index) => {
+                    const input = document.createElement('input');
+                    input.type = 'hidden';
+                    // La clave de la magia: el nombre del campo para el diccionario
+                    input.name = `RespuestasPorPregunta[${qId}]`;
+                    input.value = oId;
+                    form.appendChild(input);
+                });
+            }
+
+            // Eliminar el campo JSON innecesario
+            document.getElementById('jsonResponseInput').remove();
+
+            // Desactivar el listener y enviar
+            form.submit();
+        });
+    </script>
+}

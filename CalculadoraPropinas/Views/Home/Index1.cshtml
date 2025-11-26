@@ -1,0 +1,240 @@
+﻿@model CalculadoraPropinas.Models.CalculadoraPropina
+
+@{
+    ViewData["Title"] = "Calculadora de Propinas";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h2 class="text-center mb-0">
+                        <i class="fas fa-calculator"></i> Calculadora de Propinas
+                    </h2>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Calcular" method="post">
+                        <div class="row">
+                            <!-- Monto de la Cuenta -->
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="MontoCuenta" class="form-label fw-bold">
+                                    <i class="fas fa-receipt"></i> Monto de la Cuenta
+                                </label>
+                                <div class="input-group">
+                                    <span class="input-group-text">$</span>
+                                    <input asp-for="MontoCuenta" class="form-control"
+                                           type="number" step="0.01" min="0"
+                                           placeholder="0.00" required>
+                                </div>
+                                <span asp-validation-for="MontoCuenta" class="text-danger"></span>
+                            </div>
+
+                            <!-- Porcentaje de Propina Personalizado -->
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="PorcentajePropina" class="form-label fw-bold">
+                                    <i class="fas fa-percentage"></i> Porcentaje de Propina
+                                </label>
+                                <div class="input-group">
+                                    <input asp-for="PorcentajePropina" class="form-control"
+                                           type="number" step="0.1" min="0" max="100"
+                                           placeholder="15.0" required>
+                                    <span class="input-group-text">%</span>
+                                </div>
+                                <span asp-validation-for="PorcentajePropina" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Botones de porcentajes rápidos -->
+                        <div class="row mb-3">
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Porcentajes Rápidos:</label>
+                                <div class="d-flex flex-wrap gap-2">
+                                    @foreach (var porcentaje in CalculadoraPropinas.Models.CalculadoraPropina.PorcentajesPredefinidos)
+                                    {
+                                        <button type="button"
+                                                class="btn btn-outline-primary btn-porcentaje-rapido"
+                                                data-porcentaje="@porcentaje.Value">
+                                            @porcentaje.Key
+                                        </button>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Número de Personas -->
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <label asp-for="NumeroPersonas" class="form-label fw-bold">
+                                    <i class="fas fa-users"></i> Número de Personas
+                                </label>
+                                <input asp-for="NumeroPersonas" class="form-control"
+                                       type="number" min="1" value="1" required>
+                                <span asp-validation-for="NumeroPersonas" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Botón Calcular -->
+                        <div class="row">
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-calculator"></i> Calcular Propina
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Resultados -->
+                    @if (Model.Propina > 0)
+                    {
+                        <div class="mt-4 p-3 bg-light rounded">
+                            <h4 class="text-center mb-3">
+                                <i class="fas fa-file-invoice-dollar"></i> Resultados
+                            </h4>
+
+                            <div class="row text-center">
+                                <div class="col-md-4 mb-3">
+                                    <div class="card border-success">
+                                        <div class="card-body">
+                                            <h5 class="card-title text-success">
+                                                <i class="fas fa-money-bill-wave"></i>
+                                            </h5>
+                                            <h6 class="card-subtitle mb-2 text-muted">Propina</h6>
+                                            <h4 class="text-success">@Model.Propina.ToString("C2")</h4>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4 mb-3">
+                                    <div class="card border-primary">
+                                        <div class="card-body">
+                                            <h5 class="card-title text-primary">
+                                                <i class="fas fa-receipt"></i>
+                                            </h5>
+                                            <h6 class="card-subtitle mb-2 text-muted">Total con Propina</h6>
+                                            <h4 class="text-primary">@Model.TotalConPropina.ToString("C2")</h4>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4 mb-3">
+                                    <div class="card border-info">
+                                        <div class="card-body">
+                                            <h5 class="card-title text-info">
+                                                <i class="fas fa-user"></i>
+                                            </h5>
+                                            <h6 class="card-subtitle mb-2 text-muted">Total por Persona</h6>
+                                            <h4 class="text-info">@Model.TotalPorPersona.ToString("C2")</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Desglose detallado -->
+                            <div class="row mt-3">
+                                <div class="col-12">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h5 class="mb-0">Desglose Detallado</h5>
+                                        </div>
+                                        <div class="card-body">
+                                            <table class="table table-bordered">
+                                                <tr>
+                                                    <td><strong>Monto Original:</strong></td>
+                                                    <td class="text-end">@Model.MontoCuenta.ToString("C2")</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Propina (@Model.PorcentajePropina%):</strong></td>
+                                                    <td class="text-end">@Model.Propina.ToString("C2")</td>
+                                                </tr>
+                                                <tr class="table-primary">
+                                                    <td><strong>Total a Pagar:</strong></td>
+                                                    <td class="text-end fw-bold">@Model.TotalConPropina.ToString("C2")</td>
+                                                </tr>
+                                                <tr class="table-info">
+                                                    <td><strong>Dividido entre @Model.NumeroPersonas persona(s):</strong></td>
+                                                    <td class="text-end fw-bold">@Model.TotalPorPersona.ToString("C2") c/u</td>
+                                                </tr>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Botones de porcentajes rápidos
+            document.querySelectorAll('.btn-porcentaje-rapido').forEach(button => {
+                button.addEventListener('click', function() {
+                    const porcentaje = this.getAttribute('data-porcentaje');
+                    document.getElementById('PorcentajePropina').value = porcentaje;
+                });
+            });
+
+            // Validación en tiempo real
+            const montoInput = document.getElementById('MontoCuenta');
+            const porcentajeInput = document.getElementById('PorcentajePropina');
+
+            if (montoInput && porcentajeInput) {
+                montoInput.addEventListener('input', validarEntrada);
+                porcentajeInput.addEventListener('input', validarEntrada);
+            }
+
+            function validarEntrada() {
+                const monto = parseFloat(montoInput.value) || 0;
+                const porcentaje = parseFloat(porcentajeInput.value) || 0;
+
+                if (monto > 10000) {
+                    montoInput.classList.add('is-invalid');
+                } else {
+                    montoInput.classList.remove('is-invalid');
+                }
+
+                if (porcentaje > 100) {
+                    porcentajeInput.classList.add('is-invalid');
+                } else {
+                    porcentajeInput.classList.remove('is-invalid');
+                }
+            }
+        });
+    </script>
+}
+
+@section Styles {
+    <style>
+        .card {
+            border: none;
+            border-radius: 15px;
+        }
+
+        .card-header {
+            border-radius: 15px 15px 0 0 !important;
+        }
+
+        .btn-porcentaje-rapido {
+            transition: all 0.3s ease;
+        }
+
+            .btn-porcentaje-rapido:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            }
+
+        .input-group-text {
+            background-color: #e9ecef;
+            border: 1px solid #ced4da;
+        }
+
+        .table th {
+            border-top: none;
+        }
+    </style>
+}

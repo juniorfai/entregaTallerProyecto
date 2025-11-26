@@ -1,0 +1,43 @@
+﻿@model PlataformaRecetas.Models.Receta
+
+@{
+    ViewData["Title"] = "Eliminar Receta";
+}
+
+<div class="container mt-4">
+    <div class="alert alert-danger shadow-sm" role="alert">
+        <h4 class="alert-heading">⚠️ ¡Advertencia! Eliminación de Receta</h4>
+        <p>Está a punto de eliminar la receta "@Model.Titulo". **Esta acción no se puede deshacer.**</p>
+        <hr>
+        <h3 class="mb-0">¿Confirma que desea eliminar esta receta?</h3>
+    </div>
+
+    <div class="card shadow p-4">
+
+        <h5 class="card-title fw-bold text-danger">@Model.Titulo</h5>
+
+        <dl class="row mt-3">
+            <dt class="col-sm-4">
+                Tiempo de Preparación
+            </dt>
+            <dd class="col-sm-8">
+                @Model.TiempoPreparacionMinutos minutos
+            </dd>
+
+            <dt class="col-sm-4">
+                Instrucciones
+            </dt>
+            <dd class="col-sm-8">
+                @Html.DisplayFor(model => model.Instrucciones)
+            </dd>
+        </dl>
+
+        <hr />
+
+        <form asp-action="Eliminar" class="d-flex justify-content-between">
+            <input type="hidden" asp-for="Id" />
+            <input type="submit" value="Confirmar Eliminación" class="btn btn-danger btn-lg" />
+            <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+        </form>
+    </div>
+</div>

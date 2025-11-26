@@ -1,0 +1,46 @@
+﻿@model GestorNotas.Models.Nota
+
+@{
+    ViewData["Title"] = "Eliminar Nota";
+}
+
+<div class="container mt-4">
+
+    <div class="alert alert-danger shadow-sm" role="alert">
+        <h4 class="alert-heading">⚠️ ¡Advertencia! Eliminación de Nota</h4>
+        <p>Está a punto de eliminar la siguiente nota. **Esta acción no se puede deshacer.**</p>
+        <hr>
+        <h3 class="mb-0">¿Está seguro que desea eliminar esta nota?</h3>
+    </div>
+
+    <div class="card shadow p-4">
+
+        <h5 class="card-title fw-bold text-primary">@Model.Titulo</h5>
+        <h6 class="card-subtitle mb-2 text-muted">Categoría: <span class="badge bg-secondary">@ViewBag.CategoriaNombre</span></h6>
+
+        <dl class="row mt-3">
+            <dt class="col-sm-3">
+                Contenido
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.Contenido)
+            </dd>
+
+            <dt class="col-sm-3">
+                Fecha de Creación
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.FechaCreacion)
+            </dd>
+        </dl>
+
+        <hr />
+
+        @* Formulario POST para la acción de confirmación de eliminación *@
+        <form asp-action="Eliminar" class="d-flex justify-content-between">
+            <input type="hidden" asp-for="Id" />
+            <input type="submit" value="Confirmar Eliminación" class="btn btn-danger btn-lg" />
+            <a asp-action="Index" class="btn btn-outline-secondary">Cancelar y Volver al Listado</a>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,1093 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{773D5BC5-587B-44BB-BFD4-8D39F418AFAF}|Cronometro\\Cronometro.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\cronometro\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{773D5BC5-587B-44BB-BFD4-8D39F418AFAF}|Cronometro\\Cronometro.csproj|solutionrelative:cronometro\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{773D5BC5-587B-44BB-BFD4-8D39F418AFAF}|Cronometro\\Cronometro.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\cronometro\\views\\stopwatch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{773D5BC5-587B-44BB-BFD4-8D39F418AFAF}|Cronometro\\Cronometro.csproj|solutionrelative:cronometro\\views\\stopwatch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{773D5BC5-587B-44BB-BFD4-8D39F418AFAF}|Cronometro\\Cronometro.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\cronometro\\controllers\\stopwatchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{773D5BC5-587B-44BB-BFD4-8D39F418AFAF}|Cronometro\\Cronometro.csproj|solutionrelative:cronometro\\controllers\\stopwatchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{773D5BC5-587B-44BB-BFD4-8D39F418AFAF}|Cronometro\\Cronometro.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\cronometro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{773D5BC5-587B-44BB-BFD4-8D39F418AFAF}|Cronometro\\Cronometro.csproj|solutionrelative:cronometro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\views\\encuestas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\views\\encuestas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\controllers\\encuestascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\controllers\\encuestascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\models\\encuestacreacionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\models\\encuestacreacionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\views\\encuestas\\analizar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\views\\encuestas\\analizar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\views\\encuestas\\responder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\views\\encuestas\\responder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\views\\encuestas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\views\\encuestas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\models\\respuestaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\models\\respuestaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\models\\datosencuestas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\models\\datosencuestas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\models\\opcionrespuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\models\\opcionrespuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\models\\pregunta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\models\\pregunta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformaencuestas\\models\\encuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0032D42-87D7-48B0-931A-2CCD7033BC24}|PlataformaEncuestas\\PlataformaEncuestas.csproj|solutionrelative:plataformaencuestas\\models\\encuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9F41569-74F7-47F6-853A-D64573FCB8F5}|JuegoMemoria\\JuegoMemoria.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\juegomemoria\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9F41569-74F7-47F6-853A-D64573FCB8F5}|JuegoMemoria\\JuegoMemoria.csproj|solutionrelative:juegomemoria\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9F41569-74F7-47F6-853A-D64573FCB8F5}|JuegoMemoria\\JuegoMemoria.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\juegomemoria\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9F41569-74F7-47F6-853A-D64573FCB8F5}|JuegoMemoria\\JuegoMemoria.csproj|solutionrelative:juegomemoria\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9F41569-74F7-47F6-853A-D64573FCB8F5}|JuegoMemoria\\JuegoMemoria.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\juegomemoria\\controllers\\memorygamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9F41569-74F7-47F6-853A-D64573FCB8F5}|JuegoMemoria\\JuegoMemoria.csproj|solutionrelative:juegomemoria\\controllers\\memorygamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9F41569-74F7-47F6-853A-D64573FCB8F5}|JuegoMemoria\\JuegoMemoria.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\juegomemoria\\views\\memorygame\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9F41569-74F7-47F6-853A-D64573FCB8F5}|JuegoMemoria\\JuegoMemoria.csproj|solutionrelative:juegomemoria\\views\\memorygame\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9F41569-74F7-47F6-853A-D64573FCB8F5}|JuegoMemoria\\JuegoMemoria.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\juegomemoria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9F41569-74F7-47F6-853A-D64573FCB8F5}|JuegoMemoria\\JuegoMemoria.csproj|solutionrelative:juegomemoria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\controllers\\recetascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\controllers\\recetascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\views\\recetas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\views\\recetas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\models\\recetaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\models\\recetaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\models\\categoriareceta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\models\\categoriareceta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\models\\datosrecetas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\models\\datosrecetas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\models\\receta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\models\\receta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\views\\recetas\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\views\\recetas\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\views\\recetas\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\views\\recetas\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\views\\recetas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\views\\recetas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\plataformarecetas\\views\\recetas\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{346A6AE7-98BC-4B2B-8DF0-81B6B3411487}|PlataformaRecetas\\PlataformaRecetas.csproj|solutionrelative:plataformarecetas\\views\\recetas\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\calendarioeventos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|solutionrelative:calendarioeventos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141B1F10-611C-4CCA-84DD-4C46097C4552}|GestorNotas\\GestorNotas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\gestornotas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141B1F10-611C-4CCA-84DD-4C46097C4552}|GestorNotas\\GestorNotas.csproj|solutionrelative:gestornotas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\calendarioeventos\\models\\evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|solutionrelative:calendarioeventos\\models\\evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\calendarioeventos\\models\\datoseventos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|solutionrelative:calendarioeventos\\models\\datoseventos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\calendarioeventos\\controllers\\eventoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|solutionrelative:calendarioeventos\\controllers\\eventoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\calendarioeventos\\views\\eventos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|solutionrelative:calendarioeventos\\views\\eventos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\calendarioeventos\\views\\eventos\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|solutionrelative:calendarioeventos\\views\\eventos\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\calendarioeventos\\views\\eventos\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|solutionrelative:calendarioeventos\\views\\eventos\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\calendarioeventos\\views\\eventos\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|solutionrelative:calendarioeventos\\views\\eventos\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\calendarioeventos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D440832-EFBB-4548-8BA2-CB4B7409DA1F}|CalendarioEventos\\CalendarioEventos.csproj|solutionrelative:calendarioeventos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141B1F10-611C-4CCA-84DD-4C46097C4552}|GestorNotas\\GestorNotas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\gestornotas\\models\\datosficticios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141B1F10-611C-4CCA-84DD-4C46097C4552}|GestorNotas\\GestorNotas.csproj|solutionrelative:gestornotas\\models\\datosficticios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\tallerentrega\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|solutionrelative:tallerentrega\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141B1F10-611C-4CCA-84DD-4C46097C4552}|GestorNotas\\GestorNotas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\gestornotas\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141B1F10-611C-4CCA-84DD-4C46097C4552}|GestorNotas\\GestorNotas.csproj|solutionrelative:gestornotas\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141B1F10-611C-4CCA-84DD-4C46097C4552}|GestorNotas\\GestorNotas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\gestornotas\\models\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141B1F10-611C-4CCA-84DD-4C46097C4552}|GestorNotas\\GestorNotas.csproj|solutionrelative:gestornotas\\models\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\sistemareservasmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|solutionrelative:sistemareservasmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\sistemareservasmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|solutionrelative:sistemareservasmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\sistemareservasmvc\\views\\reservas\\confirmacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|solutionrelative:sistemareservasmvc\\views\\reservas\\confirmacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\sistemareservasmvc\\views\\reservas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|solutionrelative:sistemareservasmvc\\views\\reservas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\sistemareservasmvc\\views\\reservas\\disponibilidad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|solutionrelative:sistemareservasmvc\\views\\reservas\\disponibilidad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\sistemareservasmvc\\views\\reservas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|solutionrelative:sistemareservasmvc\\views\\reservas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\sistemareservasmvc\\controllers\\reservascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|solutionrelative:sistemareservasmvc\\controllers\\reservascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\sistemareservasmvc\\services\\reservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|solutionrelative:sistemareservasmvc\\services\\reservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\sistemareservasmvc\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|solutionrelative:sistemareservasmvc\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\sistemareservasmvc\\models\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46CAFFAB-AA3B-41ED-93F9-85C02A92DF41}|SistemaReservasMVC\\SistemaReservasMVC.csproj|solutionrelative:sistemareservasmvc\\models\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\tallerentrega\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|solutionrelative:tallerentrega\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\tallerentrega\\views\\tareas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|solutionrelative:tallerentrega\\views\\tareas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\tallerentrega\\controllers\\tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|solutionrelative:tallerentrega\\controllers\\tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\tallerentrega\\services\\tareasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|solutionrelative:tallerentrega\\services\\tareasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\tallerentrega\\services\\itareasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|solutionrelative:tallerentrega\\services\\itareasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|c:\\users\\laura daniela\\downloads\\tallerentrega\\tallerentrega\\tallerentrega\\models\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2122BFE0-2FE7-4C8A-88A0-B491CA07DAA1}|TallerEntrega\\ListaTareas.csproj|solutionrelative:tallerentrega\\models\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\Cronometro\\Program.cs",
+              "RelativeDocumentMoniker": "Cronometro\\Program.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\Cronometro\\Program.cs",
+              "RelativeToolTip": "Cronometro\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T19:16:27.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\Cronometro\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Cronometro\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\Cronometro\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Cronometro\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwDkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T19:16:21.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\Cronometro\\Views\\Stopwatch\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cronometro\\Views\\Stopwatch\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\Cronometro\\Views\\Stopwatch\\Index.cshtml",
+              "RelativeToolTip": "Cronometro\\Views\\Stopwatch\\Index.cshtml",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAqwIgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T19:14:52.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StopwatchController.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\Cronometro\\Controllers\\StopwatchController.cs",
+              "RelativeDocumentMoniker": "Cronometro\\Controllers\\StopwatchController.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\Cronometro\\Controllers\\StopwatchController.cs",
+              "RelativeToolTip": "Cronometro\\Controllers\\StopwatchController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T19:14:15.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EncuestaCreacionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\EncuestaCreacionViewModel.cs",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Models\\EncuestaCreacionViewModel.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\EncuestaCreacionViewModel.cs",
+              "RelativeToolTip": "PlataformaEncuestas\\Models\\EncuestaCreacionViewModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:56:22.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Program.cs",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Program.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Program.cs",
+              "RelativeToolTip": "PlataformaEncuestas\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:24:41.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PlataformaEncuestas\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T18:24:34.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Analizar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Views\\Encuestas\\Analizar.cshtml",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Views\\Encuestas\\Analizar.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Views\\Encuestas\\Analizar.cshtml",
+              "RelativeToolTip": "PlataformaEncuestas\\Views\\Encuestas\\Analizar.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T18:23:59.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Responder.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Views\\Encuestas\\Responder.cshtml",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Views\\Encuestas\\Responder.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Views\\Encuestas\\Responder.cshtml",
+              "RelativeToolTip": "PlataformaEncuestas\\Views\\Encuestas\\Responder.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T18:22:19.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Views\\Encuestas\\Crear.cshtml",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Views\\Encuestas\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Views\\Encuestas\\Crear.cshtml",
+              "RelativeToolTip": "PlataformaEncuestas\\Views\\Encuestas\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T18:21:25.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Views\\Encuestas\\Index.cshtml",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Views\\Encuestas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Views\\Encuestas\\Index.cshtml",
+              "RelativeToolTip": "PlataformaEncuestas\\Views\\Encuestas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T18:20:35.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EncuestasController.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Controllers\\EncuestasController.cs",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Controllers\\EncuestasController.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Controllers\\EncuestasController.cs",
+              "RelativeToolTip": "PlataformaEncuestas\\Controllers\\EncuestasController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:18:04.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RespuestaViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\RespuestaViewModel.cs",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Models\\RespuestaViewModel.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\RespuestaViewModel.cs",
+              "RelativeToolTip": "PlataformaEncuestas\\Models\\RespuestaViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:17:28.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DatosEncuestas.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\DatosEncuestas.cs",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Models\\DatosEncuestas.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\DatosEncuestas.cs",
+              "RelativeToolTip": "PlataformaEncuestas\\Models\\DatosEncuestas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:16:12.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OpcionRespuesta.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\OpcionRespuesta.cs",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Models\\OpcionRespuesta.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\OpcionRespuesta.cs",
+              "RelativeToolTip": "PlataformaEncuestas\\Models\\OpcionRespuesta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:14:41.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Pregunta.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\Pregunta.cs",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Models\\Pregunta.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\Pregunta.cs",
+              "RelativeToolTip": "PlataformaEncuestas\\Models\\Pregunta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:14:09.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Encuesta.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\Encuesta.cs",
+              "RelativeDocumentMoniker": "PlataformaEncuestas\\Models\\Encuesta.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaEncuestas\\Models\\Encuesta.cs",
+              "RelativeToolTip": "PlataformaEncuestas\\Models\\Encuesta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:13:26.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\JuegoMemoria\\Program.cs",
+              "RelativeDocumentMoniker": "JuegoMemoria\\Program.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\JuegoMemoria\\Program.cs",
+              "RelativeToolTip": "JuegoMemoria\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:01:31.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\JuegoMemoria\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "JuegoMemoria\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\JuegoMemoria\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "JuegoMemoria\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T17:01:24.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\JuegoMemoria\\Views\\MemoryGame\\Index.cshtml",
+              "RelativeDocumentMoniker": "JuegoMemoria\\Views\\MemoryGame\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\JuegoMemoria\\Views\\MemoryGame\\Index.cshtml",
+              "RelativeToolTip": "JuegoMemoria\\Views\\MemoryGame\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T17:01:01.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MemoryGameController.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\JuegoMemoria\\Controllers\\MemoryGameController.cs",
+              "RelativeDocumentMoniker": "JuegoMemoria\\Controllers\\MemoryGameController.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\JuegoMemoria\\Controllers\\MemoryGameController.cs",
+              "RelativeToolTip": "JuegoMemoria\\Controllers\\MemoryGameController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:59:39.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\JuegoMemoria\\Models\\Card.cs",
+              "RelativeDocumentMoniker": "JuegoMemoria\\Models\\Card.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\JuegoMemoria\\Models\\Card.cs",
+              "RelativeToolTip": "JuegoMemoria\\Models\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:59:09.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RecetaViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Models\\RecetaViewModel.cs",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Models\\RecetaViewModel.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Models\\RecetaViewModel.cs",
+              "RelativeToolTip": "PlataformaRecetas\\Models\\RecetaViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:43:41.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Program.cs",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Program.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Program.cs",
+              "RelativeToolTip": "PlataformaRecetas\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:48:06.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Eliminar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Recetas\\Eliminar.cshtml",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Views\\Recetas\\Eliminar.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Recetas\\Eliminar.cshtml",
+              "RelativeToolTip": "PlataformaRecetas\\Views\\Recetas\\Eliminar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:47:30.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Recetas\\Editar.cshtml",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Views\\Recetas\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Recetas\\Editar.cshtml",
+              "RelativeToolTip": "PlataformaRecetas\\Views\\Recetas\\Editar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:46:59.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Recetas\\Crear.cshtml",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Views\\Recetas\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Recetas\\Crear.cshtml",
+              "RelativeToolTip": "PlataformaRecetas\\Views\\Recetas\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:46:23.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Detalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Recetas\\Detalle.cshtml",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Views\\Recetas\\Detalle.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Recetas\\Detalle.cshtml",
+              "RelativeToolTip": "PlataformaRecetas\\Views\\Recetas\\Detalle.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:45:49.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Recetas\\Index.cshtml",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Views\\Recetas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Recetas\\Index.cshtml",
+              "RelativeToolTip": "PlataformaRecetas\\Views\\Recetas\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:44:39.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RecetasController.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Controllers\\RecetasController.cs",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Controllers\\RecetasController.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Controllers\\RecetasController.cs",
+              "RelativeToolTip": "PlataformaRecetas\\Controllers\\RecetasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:43:28.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DatosRecetas.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Models\\DatosRecetas.cs",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Models\\DatosRecetas.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Models\\DatosRecetas.cs",
+              "RelativeToolTip": "PlataformaRecetas\\Models\\DatosRecetas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:42:46.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Receta.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Models\\Receta.cs",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Models\\Receta.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Models\\Receta.cs",
+              "RelativeToolTip": "PlataformaRecetas\\Models\\Receta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:42:11.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CategoriaReceta.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Models\\CategoriaReceta.cs",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Models\\CategoriaReceta.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Models\\CategoriaReceta.cs",
+              "RelativeToolTip": "PlataformaRecetas\\Models\\CategoriaReceta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:41:27.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PlataformaRecetas\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PlataformaRecetas\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:47:56.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Program.cs",
+              "RelativeDocumentMoniker": "CalendarioEventos\\Program.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Program.cs",
+              "RelativeToolTip": "CalendarioEventos\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:34:49.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Eliminar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Views\\Eventos\\Eliminar.cshtml",
+              "RelativeDocumentMoniker": "CalendarioEventos\\Views\\Eventos\\Eliminar.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Views\\Eventos\\Eliminar.cshtml",
+              "RelativeToolTip": "CalendarioEventos\\Views\\Eventos\\Eliminar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:27:19.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Views\\Eventos\\Editar.cshtml",
+              "RelativeDocumentMoniker": "CalendarioEventos\\Views\\Eventos\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Views\\Eventos\\Editar.cshtml",
+              "RelativeToolTip": "CalendarioEventos\\Views\\Eventos\\Editar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:26:45.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Views\\Eventos\\Crear.cshtml",
+              "RelativeDocumentMoniker": "CalendarioEventos\\Views\\Eventos\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Views\\Eventos\\Crear.cshtml",
+              "RelativeToolTip": "CalendarioEventos\\Views\\Eventos\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:26:07.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Views\\Eventos\\Index.cshtml",
+              "RelativeDocumentMoniker": "CalendarioEventos\\Views\\Eventos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Views\\Eventos\\Index.cshtml",
+              "RelativeToolTip": "CalendarioEventos\\Views\\Eventos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:24:50.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EventosController.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Controllers\\EventosController.cs",
+              "RelativeDocumentMoniker": "CalendarioEventos\\Controllers\\EventosController.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Controllers\\EventosController.cs",
+              "RelativeToolTip": "CalendarioEventos\\Controllers\\EventosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:06:41.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DatosEventos.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Models\\DatosEventos.cs",
+              "RelativeDocumentMoniker": "CalendarioEventos\\Models\\DatosEventos.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Models\\DatosEventos.cs",
+              "RelativeToolTip": "CalendarioEventos\\Models\\DatosEventos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:05:52.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Evento.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Models\\Evento.cs",
+              "RelativeDocumentMoniker": "CalendarioEventos\\Models\\Evento.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Models\\Evento.cs",
+              "RelativeToolTip": "CalendarioEventos\\Models\\Evento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:04:57.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\GestorNotas\\Program.cs",
+              "RelativeDocumentMoniker": "GestorNotas\\Program.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\GestorNotas\\Program.cs",
+              "RelativeToolTip": "GestorNotas\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T23:30:56.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CalendarioEventos\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\CalendarioEventos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CalendarioEventos\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:28:04.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DatosFicticios.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\GestorNotas\\Models\\DatosFicticios.cs",
+              "RelativeDocumentMoniker": "GestorNotas\\Models\\DatosFicticios.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\GestorNotas\\Models\\DatosFicticios.cs",
+              "RelativeToolTip": "GestorNotas\\Models\\DatosFicticios.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T23:42:28.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Nota.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\GestorNotas\\Models\\Nota.cs",
+              "RelativeDocumentMoniker": "GestorNotas\\Models\\Nota.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\GestorNotas\\Models\\Nota.cs",
+              "RelativeToolTip": "GestorNotas\\Models\\Nota.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T23:41:37.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\GestorNotas\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "GestorNotas\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\GestorNotas\\Models\\Categoria.cs",
+              "RelativeToolTip": "GestorNotas\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T23:41:03.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Program.cs",
+              "RelativeDocumentMoniker": "TallerEntrega\\Program.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Program.cs",
+              "RelativeToolTip": "TallerEntrega\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:18:00.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservasMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SistemaReservasMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T22:25:51.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaReservasMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Program.cs",
+              "RelativeToolTip": "SistemaReservasMVC\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:25:03.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Confirmacion.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Views\\Reservas\\Confirmacion.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservasMVC\\Views\\Reservas\\Confirmacion.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Views\\Reservas\\Confirmacion.cshtml",
+              "RelativeToolTip": "SistemaReservasMVC\\Views\\Reservas\\Confirmacion.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T22:24:48.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Views\\Reservas\\Crear.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservasMVC\\Views\\Reservas\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Views\\Reservas\\Crear.cshtml",
+              "RelativeToolTip": "SistemaReservasMVC\\Views\\Reservas\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T22:24:13.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Disponibilidad.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Views\\Reservas\\Disponibilidad.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservasMVC\\Views\\Reservas\\Disponibilidad.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Views\\Reservas\\Disponibilidad.cshtml",
+              "RelativeToolTip": "SistemaReservasMVC\\Views\\Reservas\\Disponibilidad.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T22:23:43.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Views\\Reservas\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservasMVC\\Views\\Reservas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Views\\Reservas\\Index.cshtml",
+              "RelativeToolTip": "SistemaReservasMVC\\Views\\Reservas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T22:23:14.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ReservasController.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Controllers\\ReservasController.cs",
+              "RelativeDocumentMoniker": "SistemaReservasMVC\\Controllers\\ReservasController.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Controllers\\ReservasController.cs",
+              "RelativeToolTip": "SistemaReservasMVC\\Controllers\\ReservasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:20:27.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ReservaService.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Services\\ReservaService.cs",
+              "RelativeDocumentMoniker": "SistemaReservasMVC\\Services\\ReservaService.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Services\\ReservaService.cs",
+              "RelativeToolTip": "SistemaReservasMVC\\Services\\ReservaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:17:51.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Servicio.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Models\\Servicio.cs",
+              "RelativeDocumentMoniker": "SistemaReservasMVC\\Models\\Servicio.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Models\\Servicio.cs",
+              "RelativeToolTip": "SistemaReservasMVC\\Models\\Servicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:17:19.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Models\\Reserva.cs",
+              "RelativeDocumentMoniker": "SistemaReservasMVC\\Models\\Reserva.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\Models\\Reserva.cs",
+              "RelativeToolTip": "SistemaReservasMVC\\Models\\Reserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:16:33.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TallerEntrega\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TallerEntrega\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T20:19:49.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Views\\Tareas\\Index.cshtml",
+              "RelativeDocumentMoniker": "TallerEntrega\\Views\\Tareas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Views\\Tareas\\Index.cshtml",
+              "RelativeToolTip": "TallerEntrega\\Views\\Tareas\\Index.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAEYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T20:16:31.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "TareasController.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Controllers\\TareasController.cs",
+              "RelativeDocumentMoniker": "TallerEntrega\\Controllers\\TareasController.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Controllers\\TareasController.cs",
+              "RelativeToolTip": "TallerEntrega\\Controllers\\TareasController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:11:40.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "TareasService.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Services\\TareasService.cs",
+              "RelativeDocumentMoniker": "TallerEntrega\\Services\\TareasService.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Services\\TareasService.cs",
+              "RelativeToolTip": "TallerEntrega\\Services\\TareasService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:10:34.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ITareasService.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Services\\ITareasService.cs",
+              "RelativeDocumentMoniker": "TallerEntrega\\Services\\ITareasService.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Services\\ITareasService.cs",
+              "RelativeToolTip": "TallerEntrega\\Services\\ITareasService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:08:48.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Tarea.cs",
+              "DocumentMoniker": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Models\\Tarea.cs",
+              "RelativeDocumentMoniker": "TallerEntrega\\Models\\Tarea.cs",
+              "ToolTip": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\TallerEntrega\\Models\\Tarea.cs",
+              "RelativeToolTip": "TallerEntrega\\Models\\Tarea.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:06:48.314Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

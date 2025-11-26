@@ -1,0 +1,12 @@
+﻿@model SistemaReservasMVC.Models.Reserva
+@{
+    var servicio = ViewBag.Servicio;
+}
+
+<h2>Reserva Confirmada</h2>
+
+<p>Servicio: @servicio.Nombre</p>
+<p>Usuario: @Model.NombreUsuario</p>
+<p>Fecha: @Model.Fecha</p>
+
+<a href="/Reservas/Index">Volver</a>

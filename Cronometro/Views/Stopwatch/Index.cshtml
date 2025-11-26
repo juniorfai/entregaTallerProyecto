@@ -1,0 +1,267 @@
+﻿@{
+    ViewData["Title"] = "Cronómetro Online";
+}
+
+@section Head {
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <style>
+        /* Paleta de Colores Estética (Dark Mode, Neon Accents) */
+        :root {
+            --color-bg-dark: #121212; /* Fondo muy oscuro */
+            --color-text-light: #f0f0f0;
+            --color-accent-blue: #00bcd4; /* Cian vibrante para el acento */
+            --color-shadow: rgba(0, 188, 212, 0.5); /* Sombra de neón */
+            --color-button-start: #4caf50; /* Verde para iniciar */
+            --color-button-pause: #ff9800; /* Naranja para pausa */
+            --color-button-reset: #f44336; /* Rojo para reinicio */
+        }
+
+        body {
+            background-color: var(--color-bg-dark);
+            color: var(--color-text-light);
+            font-family: 'Arial', sans-serif;
+            min-height: 100vh; /* Asegurar que ocupe toda la altura */
+        }
+
+        .stopwatch-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: calc(100vh - 56px); /* Ajustar para la altura de la navbar de Bootstrap */
+            padding: 20px;
+        }
+
+        .stopwatch-container {
+            background: #1e1e1e;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 40px var(--color-shadow);
+            text-align: center;
+            width: 100%;
+            max-width: 450px;
+        }
+
+        /* Estilo del display del tiempo */
+        #display {
+            font-size: 4.5rem; /* Tamaño grande */
+            font-weight: bold;
+            color: var(--color-accent-blue);
+            text-shadow: 0 0 10px var(--color-shadow);
+            margin-bottom: 30px;
+            letter-spacing: 3px;
+        }
+
+        .btn-control {
+            border: none;
+            padding: 10px 20px; /* 🛑 REDUCIR EL PADDING 🛑 */
+            margin: 0 8px; /* 🛑 REDUCIR EL MARGEN ENTRE BOTONES 🛑 */
+            font-size: 1rem; /* 🛑 REDUCIR EL TAMAÑO DE FUENTE 🛑 */
+            border-radius: 8px; /* Ligeramente más pequeños los bordes */
+            transition: all 0.3s ease;
+            color: var(--color-bg-dark);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); /* Sombra un poco más pequeña */
+            min-width: 100px; /* 🛑 ANCHO MÍNIMO MÁS PEQUEÑO 🛑 */
+        }
+
+            .btn-control:hover {
+                transform: translateY(-3px);
+                opacity: 0.9;
+            }
+
+        /* Colores específicos */
+        #startPauseBtn {
+            background-color: var(--color-button-start);
+        }
+
+        #startPauseBtn.paused {
+            background-color: var(--color-button-pause);
+        }
+
+        #resetBtn {
+            background-color: var(--color-button-reset);
+            color: var(--color-text-light);
+        }
+
+        #lapBtn {
+            background-color: #6c757d;
+            color: var(--color-text-light);
+        }
+
+        /* Contenedor de Vueltas */
+        #laps {
+            margin-top: 30px;
+            max-height: 200px;
+            overflow-y: auto;
+            border-top: 1px solid #333;
+            padding-top: 15px;
+        }
+
+        .lap-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px dashed #333;
+            font-size: 1rem;
+        }
+
+        .lap-number {
+            font-weight: bold;
+            color: var(--color-accent-blue);
+        }
+    </style>
+}
+
+<div class="stopwatch-wrapper">
+    <div class="stopwatch-container">
+        <h1 class="mb-5 text-light">Cronómetro Digital</h1>
+
+        <div id="display">00:00:00.00</div>
+
+        <div class="controls mb-4">
+            <button id="startPauseBtn" class="btn-control">
+                <i class="bi bi-play-fill me-2"></i> Iniciar
+            </button>
+            <button id="lapBtn" class="btn-control" disabled>
+                <i class="bi bi-flag-fill me-2"></i> Vuelta
+            </button>
+            <button id="resetBtn" class="btn-control">
+                <i class="bi bi-arrow-counterclockwise me-2"></i> Reiniciar
+            </button>
+        </div>
+
+        <div id="laps">
+            <p class="text-muted" id="no-laps-message">No hay vueltas registradas.</p>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // --- LÓGICA DEL CRONÓMETRO (JAVASCRIPT) ---
+
+        // 1. Elementos del DOM
+        const display = document.getElementById('display');
+        const startPauseBtn = document.getElementById('startPauseBtn');
+        const lapBtn = document.getElementById('lapBtn');
+        const resetBtn = document.getElementById('resetBtn');
+        const lapsContainer = document.getElementById('laps');
+        const noLapsMessage = document.getElementById('no-laps-message');
+
+        // 2. Variables de Estado
+        let startTime; // Marca de tiempo cuando se inicia o reanuda
+        let elapsedTime = 0; // Tiempo transcurrido total en milisegundos
+        let timerInterval; // Referencia al intervalo de tiempo
+        let isRunning = false;
+        let lapCounter = 0;
+
+        // 3. Funciones de Formato y Visualización
+
+        // Formatea los milisegundos a HH:MM:SS.ms
+        function formatTime(ms) {
+            const date = new Date(ms);
+
+            // Extraer componentes
+            const hours = String(date.getUTCHours()).padStart(2, '0');
+            const minutes = String(date.getUTCMinutes()).padStart(2, '0');
+            const seconds = String(date.getUTCSeconds()).padStart(2, '0');
+            const centiseconds = String(Math.floor(date.getUTCMilliseconds() / 10)).padStart(2, '0'); // Decimas y centésimas
+
+            return `${hours}:${minutes}:${seconds}.${centiseconds}`;
+        }
+
+        // Actualiza el display cada 10 milisegundos
+        function updateDisplay() {
+            const currentTime = Date.now();
+            elapsedTime = currentTime - startTime + (timerInterval ? elapsedTime : 0);
+            display.textContent = formatTime(elapsedTime);
+        }
+
+        // 4. Funciones de Control del Cronómetro
+
+        function startTimer() {
+            if (isRunning) return;
+
+            isRunning = true;
+            startTime = Date.now();
+
+            // Actualizar cada 10ms para precisión en los centisegundos
+            timerInterval = setInterval(updateDisplay, 10);
+
+            startPauseBtn.innerHTML = '<i class="bi bi-pause-fill me-2"></i> Pausar';
+            startPauseBtn.classList.add('paused');
+            lapBtn.disabled = false;
+        }
+
+        function pauseTimer() {
+            if (!isRunning) return;
+
+            isRunning = false;
+            clearInterval(timerInterval);
+            timerInterval = null; // Limpiar la referencia
+
+            // Ajustar elapsedTime para la reanudación (se hace en updateDisplay de forma implícita)
+
+            startPauseBtn.innerHTML = '<i class="bi bi-play-fill me-2"></i> Continuar';
+            startPauseBtn.classList.remove('paused');
+            lapBtn.disabled = true;
+        }
+
+        function resetTimer() {
+            pauseTimer(); // Asegurar que se detenga
+
+            // Reiniciar variables
+            elapsedTime = 0;
+            lapCounter = 0;
+
+            // Reiniciar display y botones
+            display.textContent = '00:00:00.00';
+            startPauseBtn.innerHTML = '<i class="bi bi-play-fill me-2"></i> Iniciar';
+            startPauseBtn.classList.remove('paused');
+            lapBtn.disabled = true;
+
+            // Limpiar vueltas
+            lapsContainer.innerHTML = `<p class="text-muted" id="no-laps-message">No hay vueltas registradas.</p>`;
+            noLapsMessage.style.display = 'block';
+        }
+
+        function toggleStartPause() {
+            if (isRunning) {
+                pauseTimer();
+            } else {
+                startTimer();
+            }
+        }
+
+        // 5. Lógica de Vueltas (Tiempos Parciales)
+
+        function recordLap() {
+            if (!isRunning) return;
+
+            lapCounter++;
+            const lapTime = formatTime(elapsedTime);
+
+            // Crear el elemento de la vuelta
+            const lapItem = document.createElement('div');
+            lapItem.classList.add('lap-item');
+            lapItem.innerHTML = `
+                <span class="lap-number">Vuelta ${lapCounter}:</span>
+                <span class="lap-time">${lapTime}</span>
+            `;
+
+            // Insertar la nueva vuelta al inicio del contenedor (el más reciente arriba)
+            lapsContainer.prepend(lapItem);
+
+            // Ocultar el mensaje "No hay vueltas"
+            if (noLapsMessage) {
+                noLapsMessage.style.display = 'none';
+            }
+        }
+
+        // 6. Eventos
+        startPauseBtn.addEventListener('click', toggleStartPause);
+        resetBtn.addEventListener('click', resetTimer);
+        lapBtn.addEventListener('click', recordLap);
+
+    </script>
+}

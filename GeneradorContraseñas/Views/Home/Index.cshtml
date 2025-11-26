@@ -1,0 +1,317 @@
+﻿@model GeneradorContraseñas.Models.ConfiguracionContraseña
+
+@{
+    ViewData["Title"] = "Generador de Contraseñas Seguras";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h2 class="text-center mb-0">
+                        <i class="fas fa-key"></i> Generador de Contraseñas Seguras
+                    </h2>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Generar" method="post">
+                        <!-- Configuración de Longitud -->
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <label asp-for="Longitud" class="form-label fw-bold">
+                                    <i class="fas fa-ruler"></i> Longitud de la Contraseña
+                                </label>
+                                <input asp-for="Longitud" type="range" class="form-range"
+                                       min="4" max="50" step="1"
+                                       oninput="document.getElementById('longitudValue').textContent = this.value">
+                                <div class="d-flex justify-content-between">
+                                    <small>4</small>
+                                    <span id="longitudValue" class="fw-bold">@Model.Longitud</span>
+                                    <small>50</small>
+                                </div>
+                                <span asp-validation-for="Longitud" class="text-danger"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Generación Rápida:</label>
+                                <div class="d-grid gap-2">
+                                    <button type="submit" name="longitud" value="12"
+                                            class="btn btn-outline-primary btn-sm">
+                                        <i class="fas fa-bolt"></i> 12 Caracteres
+                                    </button>
+                                    <button type="submit" name="longitud" value="16"
+                                            class="btn btn-outline-primary btn-sm">
+                                        <i class="fas fa-shield-alt"></i> 16 Caracteres
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tipos de Caracteres -->
+                        <div class="row mb-4">
+                            <div class="col-12">
+                                <label class="form-label fw-bold">
+                                    <i class="fas fa-font"></i> Tipos de Caracteres
+                                </label>
+                                <div class="row">
+                                    <div class="col-md-3 mb-2">
+                                        <div class="form-check">
+                                            <input asp-for="IncluirMayusculas" class="form-check-input" type="checkbox">
+                                            <label asp-for="IncluirMayusculas" class="form-check-label">
+                                                <i class="fas fa-text-height"></i> Mayúsculas (A-Z)
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 mb-2">
+                                        <div class="form-check">
+                                            <input asp-for="IncluirMinusculas" class="form-check-input" type="checkbox">
+                                            <label asp-for="IncluirMinusculas" class="form-check-label">
+                                                <i class="fas fa-text-width"></i> Minúsculas (a-z)
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 mb-2">
+                                        <div class="form-check">
+                                            <input asp-for="IncluirNumeros" class="form-check-input" type="checkbox">
+                                            <label asp-for="IncluirNumeros" class="form-check-label">
+                                                <i class="fas fa-hashtag"></i> Números (0-9)
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 mb-2">
+                                        <div class="form-check">
+                                            <input asp-for="IncluirSimbolos" class="form-check-input" type="checkbox">
+                                            <label asp-for="IncluirSimbolos" class="form-check-label">
+                                                <i class="fas fa-asterisk"></i> Símbolos (!@@#$%^&amp;*)
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Opciones Avanzadas -->
+                        <div class="row mb-4">
+                            <div class="col-12">
+                                <label class="form-label fw-bold">
+                                    <i class="fas fa-cogs"></i> Opciones Avanzadas
+                                </label>
+                                <div class="form-check">
+                                    <input asp-for="ExcluirCaracteresAmbiguos" class="form-check-input" type="checkbox">
+                                    <label asp-for="ExcluirCaracteresAmbiguos" class="form-check-label">
+                                        Excluir caracteres ambiguos (I, l, 1, O, 0)
+                                    </label>
+                                </div>
+                                <small class="text-muted">
+                                    Excluye caracteres que pueden confundirse entre sí para mayor legibilidad.
+                                </small>
+                            </div>
+                        </div>
+
+                        <!-- Botón Generar -->
+                        <div class="row mb-4">
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-magic"></i> Generar Contraseña Segura
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Resultado -->
+                    @if (!string.IsNullOrEmpty(Model.ContraseñaGenerada))
+                    {
+                        <div class="mt-4 p-4 bg-light rounded">
+                            <h4 class="text-center mb-3">
+                                <i class="fas fa-lock"></i> Contraseña Generada
+                            </h4>
+
+                            <!-- Contraseña Generada -->
+                            <div class="card mb-3">
+                                <div class="card-body">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control form-control-lg text-center fw-bold font-monospace"
+                                               id="contraseñaGenerada" value="@Model.ContraseñaGenerada" readonly>
+                                        <button class="btn btn-outline-secondary" type="button"
+                                                onclick="copiarContraseña()">
+                                            <i class="fas fa-copy"></i> Copiar
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Indicador de Fuerza -->
+                            <div class="row mb-3">
+                                <div class="col-12">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                Fuerza de la Contraseña:
+                                                <span class="badge bg-@ObtenerColorFuerza(Model.FuerzaContraseña)">
+                                                    @Model.MensajeFuerza
+                                                </span>
+                                            </h5>
+                                            <div class="progress" style="height: 10px;">
+                                                @{
+                                                    var porcentaje = Model.FuerzaContraseña * 20;
+                                                    var color = ObtenerColorFuerza(Model.FuerzaContraseña);
+                                                }
+                                                <div class="progress-bar bg-@color"
+                                                     role="progressbar"
+                                                     style="width: @(porcentaje)%"
+                                                     aria-valuenow="@Model.FuerzaContraseña"
+                                                     aria-valuemin="0"
+                                                     aria-valuemax="5">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Estadísticas de Seguridad -->
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <div class="card border-info">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title text-info">
+                                                <i class="fas fa-calculator"></i>
+                                            </h5>
+                                            <h6 class="card-subtitle mb-2 text-muted">Combinaciones Posibles</h6>
+                                            <h4 class="text-info">
+                                                @if (ViewData["CombinacionesPosibles"] != null)
+                                                {
+                                                    var combinaciones = (long)ViewData["CombinacionesPosibles"];
+                                                    @combinaciones.ToString("N0")
+                                                }
+                                                else
+                                                {
+                                                    <text>0</text>
+                                                }
+                                            </h4>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 mb-3">
+                                    <div class="card border-warning">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title text-warning">
+                                                <i class="fas fa-clock"></i>
+                                            </h5>
+                                            <h6 class="card-subtitle mb-2 text-muted">Tiempo Estimado de Descifrado</h6>
+                                            <h4 class="text-warning">@(ViewData["TiempoDescifrado"] ?? "N/A")</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Consejos de Seguridad -->
+                            <div class="alert alert-info mt-3">
+                                <h6><i class="fas fa-lightbulb"></i> Consejos de Seguridad:</h6>
+                                <ul class="mb-0">
+                                    <li>Utiliza contraseñas de al menos 12 caracteres</li>
+                                    <li>Combina mayúsculas, minúsculas, números y símbolos</li>
+                                    <li>No reutilices contraseñas en diferentes servicios</li>
+                                    <li>Considera usar un gestor de contraseñas</li>
+                                </ul>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@functions {
+    public string ObtenerColorFuerza(int fuerza)
+    {
+        return fuerza switch
+        {
+            1 => "danger",    // Muy Débil
+            2 => "warning",   // Débil
+            3 => "info",      // Moderada
+            4 => "primary",   // Fuerte
+            5 => "success",   // Muy Fuerte
+            _ => "secondary"
+        };
+    }
+}
+
+@section Scripts {
+    <script>
+        function copiarContraseña() {
+            const contraseñaInput = document.getElementById('contraseñaGenerada');
+            contraseñaInput.select();
+            contraseñaInput.setSelectionRange(0, 99999); // Para dispositivos móviles
+
+            try {
+                navigator.clipboard.writeText(contraseñaInput.value).then(() => {
+                    // Mostrar mensaje de éxito
+                    const boton = event.target;
+                    const originalHTML = boton.innerHTML;
+                    boton.innerHTML = '<i class="fas fa-check"></i> ¡Copiada!';
+                    boton.classList.remove('btn-outline-secondary');
+                    boton.classList.add('btn-success');
+
+                    setTimeout(() => {
+                        boton.innerHTML = originalHTML;
+                        boton.classList.remove('btn-success');
+                        boton.classList.add('btn-outline-secondary');
+                    }, 2000);
+                });
+            } catch (err) {
+                // Fallback para navegadores antiguos
+                document.execCommand('copy');
+            }
+        }
+
+        // Actualizar el valor del rango en tiempo real
+        document.addEventListener('DOMContentLoaded', function() {
+            const longitudSlider = document.querySelector('input[type="range"]');
+            const longitudValue = document.getElementById('longitudValue');
+
+            if (longitudSlider && longitudValue) {
+                longitudSlider.addEventListener('input', function() {
+                    longitudValue.textContent = this.value;
+                });
+            }
+        });
+    </script>
+}
+
+@section Styles {
+    <style>
+        .card {
+            border: none;
+            border-radius: 15px;
+        }
+
+        .card-header {
+            border-radius: 15px 15px 0 0 !important;
+        }
+
+        .form-range::-webkit-slider-thumb {
+            background: #0d6efd;
+        }
+
+        .form-range::-moz-range-thumb {
+            background: #0d6efd;
+        }
+
+        .font-monospace {
+            font-family: 'Courier New', monospace;
+            letter-spacing: 1px;
+        }
+
+        .progress {
+            border-radius: 5px;
+        }
+
+        .btn-outline-primary:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+}

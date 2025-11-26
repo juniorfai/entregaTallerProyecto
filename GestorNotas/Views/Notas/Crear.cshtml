@@ -1,0 +1,56 @@
+﻿@model GestorNotas.Models.Nota
+
+@{
+    ViewData["Title"] = "Crear Nota";
+}
+
+<div class="container mt-4">
+    <h1>Crear Nueva Nota ✏️</h1>
+
+    <div class="card shadow-lg p-4">
+        <div class="row">
+            <div class="col-md-8">
+                <form asp-action="Crear">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    @* Campo Título *@
+                    <div class="mb-3">
+                        <label asp-for="Titulo" class="form-label fw-bold"></label>
+                        <input asp-for="Titulo" class="form-control" />
+                        <span asp-validation-for="Titulo" class="text-danger"></span>
+                    </div>
+
+                    @* Campo Contenido *@
+                    <div class="mb-3">
+                        <label asp-for="Contenido" class="form-label fw-bold"></label>
+                        <textarea asp-for="Contenido" class="form-control" rows="8"></textarea>
+                        <span asp-validation-for="Contenido" class="text-danger"></span>
+                    </div>
+
+                    @* DropDownList para Categoría *@
+                    <div class="mb-3">
+                        <label asp-for="CategoriaId" class="form-label fw-bold"></label>
+                        <select asp-for="CategoriaId" class="form-select"
+                                asp-items="@(new SelectList(ViewBag.Categorias, "Id", "Nombre"))">
+                            <option value="">-- Seleccione Categoría --</option>
+                        </select>
+                        <span asp-validation-for="CategoriaId" class="text-danger"></span>
+                    </div>
+
+                    <hr class="my-4" />
+
+                    <div class="d-flex justify-content-between">
+                        <input type="submit" value="Guardar Nota" class="btn btn-success btn-lg" />
+                        <a asp-action="Index" class="btn btn-outline-secondary">Volver al Listado</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

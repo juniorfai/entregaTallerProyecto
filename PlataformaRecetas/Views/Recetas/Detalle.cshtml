@@ -1,0 +1,69 @@
+﻿@model PlataformaRecetas.Models.Receta
+
+@{
+    ViewData["Title"] = Model.Titulo;
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white text-center py-4">
+                    <h1 class="mb-0">@Model.Titulo</h1>
+                    <span class="badge bg-light text-dark fs-6 mt-2">
+                        <i class="bi bi-tag-fill me-1"></i> @ViewBag.CategoriaNombre
+                    </span>
+                </div>
+
+                <div class="card-body p-5">
+
+                    <div class="row mb-5 text-center">
+                        <div class="col-md-12">
+                            <p class="lead fw-bold text-secondary">
+                                <i class="bi bi-clock-fill me-2"></i> Tiempo Total de Preparación: @Model.TiempoPreparacionMinutos minutos
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        @* Columna de Ingredientes *@
+                        <div class="col-md-5">
+                            <div class="card border-success h-100">
+                                <div class="card-header bg-success text-white fw-bold">
+                                    <i class="bi bi-basket-fill me-2"></i> Ingredientes
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    @foreach (var ingrediente in ViewBag.IngredientesLista)
+                                    {
+                                        <li class="list-group-item">@ingrediente.Trim()</li>
+                                    }
+                                </ul>
+                            </div>
+                        </div>
+
+                        @* Columna de Instrucciones *@
+                        <div class="col-md-7">
+                            <div class="card border-secondary h-100">
+                                <div class="card-header bg-secondary text-white fw-bold">
+                                    <i class="bi bi-list-ol me-2"></i> Instrucciones
+                                </div>
+                                <div class="card-body">
+                                    <p style="white-space: pre-wrap;">@Model.Instrucciones</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-footer bg-light d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-outline-secondary">Volver al Libro de Recetas</a>
+                    <div>
+                        <a asp-action="Editar" asp-route-id="@Model.Id" class="btn btn-warning me-2">Editar</a>
+                        <a asp-action="Eliminar" asp-route-id="@Model.Id" class="btn btn-danger">Eliminar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,17 @@
+﻿@model List<DateTime>
+@{
+    var servicio = ViewBag.Servicio;
+}
+
+<h2>Disponibilidad para @servicio.Nombre</h2>
+
+<ul>
+    @foreach (var f in Model)
+    {
+        <li>
+            @f —
+            <a href="/Reservas/Crear?id=@servicio.Id&fecha=@f">Reservar</a>
+        </li>
+    }
+</ul>
+

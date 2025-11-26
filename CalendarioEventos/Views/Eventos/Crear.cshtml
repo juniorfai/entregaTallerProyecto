@@ -1,0 +1,59 @@
+﻿@model CalendarioEventos.Models.Evento
+
+@{
+    ViewData["Title"] = "Crear Evento";
+}
+
+<div class="container mt-4">
+    <h1>Crear Nuevo Evento ➕</h1>
+
+    <div class="card shadow-lg p-4">
+        <div class="row">
+            <div class="col-md-8">
+                <form asp-action="Crear">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    @* Campo Título *@
+                    <div class="mb-3">
+                        <label asp-for="Titulo" class="form-label fw-bold"></label>
+                        <input asp-for="Titulo" class="form-control" />
+                        <span asp-validation-for="Titulo" class="text-danger"></span>
+                    </div>
+
+                    @* Campo Fecha y Hora (usando datetime-local) *@
+                    <div class="mb-3">
+                        <label asp-for="FechaHora" class="form-label fw-bold"></label>
+                        <input asp-for="FechaHora" type="datetime-local" class="form-control" />
+                        <span asp-validation-for="FechaHora" class="text-danger"></span>
+                    </div>
+
+                    @* Campo Descripción *@
+                    <div class="mb-3">
+                        <label asp-for="Descripcion" class="form-label fw-bold"></label>
+                        <textarea asp-for="Descripcion" class="form-control" rows="5"></textarea>
+                        <span asp-validation-for="Descripcion" class="text-danger"></span>
+                    </div>
+
+                    @* Checkbox para Recordatorio *@
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" asp-for="RequiereRecordatorio" type="checkbox" />
+                        <label class="form-check-label fw-bold" asp-for="RequiereRecordatorio"></label>
+                    </div>
+
+                    <hr class="my-4" />
+
+                    <div class="d-flex justify-content-between">
+                        <input type="submit" value="Guardar Evento" class="btn btn-primary btn-lg" />
+                        <a asp-action="Index" class="btn btn-outline-secondary">Volver al Calendario</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

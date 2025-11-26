@@ -1,0 +1,322 @@
+﻿@{
+    ViewData["Title"] = "Juego de Memoria - Entrenador Cerebral";
+}
+
+@section Head {
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <style>
+        /* Paleta de Colores Vibrantes para el Ambiente */
+        :root {
+            --color-bg-primary: #1e1e3f; /* Azul Oscuro Profundo */
+            --color-card-front: #ff6b6b; /* Rojo Coral */
+            --color-card-back: #4ecdc4; /* Turquesa */
+            --color-matched: #ffcd29; /* Amarillo Brillo */
+            --color-text-light: #f5f5f5;
+        }
+
+        body {
+            background-color: var(--color-bg-primary);
+            color: var(--color-text-light);
+        }
+
+        .game-board {
+            display: grid;
+            gap: 15px;
+            perspective: 1000px;
+        }
+
+        /* Estilo general de la carta */
+        .card-container {
+            height: 120px; /* Altura Fija */
+            width: 100%; /* Ancho Dinámico dentro del grid */
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.6s;
+            cursor: pointer;
+        }
+
+        /* Estilos para el frente y el reverso */
+        .card-face {
+            position: absolute;
+            height: 100%;
+            width: 100%;
+            backface-visibility: hidden;
+            border-radius: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2.5rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Reverso de la carta (parte inicial) */
+        .card-back {
+            background-color: var(--color-card-back);
+            color: var(--color-text-light);
+            border: 4px solid var(--color-text-light);
+            transform: rotateY(0deg);
+        }
+
+        /* Frente de la carta (imagen/icono) */
+        .card-front {
+            background-color: var(--color-card-front);
+            color: var(--color-text-light);
+            transform: rotateY(180deg);
+        }
+
+        /* Estado volteado (clase CSS añadida por JS) */
+        .is-flipped {
+            transform: rotateY(180deg);
+            pointer-events: none; /* Desactivar clics mientras está volteada */
+        }
+
+        /* Estado de match */
+        .is-matched {
+            pointer-events: none;
+            opacity: 0.9;
+        }
+
+            /* Animación y color de match */
+            .is-matched .card-back, .is-matched .card-front {
+                background-color: var(--color-matched);
+                border-color: #f7a000;
+                animation: pulse 1s infinite alternate;
+            }
+
+        @@keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+
+            100% {
+                transform: scale(1.03);
+            }
+        }
+
+        /* Estilo para el panel de control */
+        .control-panel {
+            background-color: #2a2a50;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+}
+
+<div class="container py-5">
+    <div class="row">
+        <div class="col-md-12 text-center mb-4">
+            <h1 class="display-3 fw-bold text-shadow">🧠 Juego de Memoria 💡</h1>
+        </div>
+    </div>
+
+    <div class="row">
+
+        <div class="col-md-4 mb-4">
+            <div class="control-panel">
+                <h3 class="text-info mb-3">Opciones y Puntaje</h3>
+
+                <div class="mb-4">
+                    <label for="difficulty" class="form-label">Nivel de Dificultad:</label>
+                    <select id="difficulty" class="form-select bg-dark text-white border-info">
+                        <option value="8">Fácil (4x4)</option>
+                        <option value="12">Medio (4x6)</option>
+                        <option value="18">Difícil (6x6)</option>
+                    </select>
+                </div>
+
+                <div class="mb-4">
+                    <p class="fs-5 mb-1">Intentos: <span id="attempts-count" class="badge bg-danger fs-5">0</span></p>
+                    <p class="fs-5">Parejas Encontradas: <span id="matched-count" class="badge bg-success fs-5">0</span></p>
+                </div>
+
+                <button id="restart-button" class="btn btn-warning w-100 btn-lg">
+                    <i class="bi bi-arrow-counterclockwise me-2"></i> Reiniciar Juego
+                </button>
+            </div>
+        </div>
+
+        <div class="col-md-8">
+            <div id="game-board" class="game-board">
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // --- LÓGICA DEL JUEGO DE MEMORIA (JAVASCRIPT) ---
+
+        // 1. Elementos del DOM
+        const gameBoard = document.getElementById('game-board');
+        const difficultySelect = document.getElementById('difficulty');
+        const restartButton = document.getElementById('restart-button');
+        const attemptsCount = document.getElementById('attempts-count');
+        const matchedCount = document.getElementById('matched-count');
+
+        // 2. Estado del Juego
+        let cardIcons = [
+            'bi-apple', 'bi-bell', 'bi-car-front', 'bi-cloud', 'bi-cup-hot', 'bi-diamond',
+            'bi-flower1', 'bi-gift', 'bi-heart', 'bi-key', 'bi-lightning', 'bi-moon',
+            'bi-palette', 'bi-puzzle', 'bi-star', 'bi-sun', 'bi-tree', 'bi-wallet'
+        ];
+
+        let difficulty = 8; // Número de parejas (4x4 grid)
+        let cards = [];
+        let firstCard = null;
+        let secondCard = null;
+        let lockBoard = false;
+        let attempts = 0;
+        let matchedPairs = 0;
+
+        // 3. Funciones de Juego
+
+        // Crea y mezcla el array de cartas
+        function createCards(numPairs) {
+            let selectedIcons = cardIcons.slice(0, numPairs);
+
+            // Duplicar y asignar IDs
+            let gameIcons = selectedIcons.concat(selectedIcons).map((icon, index) => ({
+                id: index, // ID único de la instancia de la carta
+                matchId: selectedIcons.indexOf(icon), // ID de la pareja (0 a numPairs-1)
+                icon: icon,
+                isFlipped: false,
+                isMatched: false
+            }));
+
+            // Algoritmo de mezcla (Fisher-Yates)
+            for (let i = gameIcons.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [gameIcons[i], gameIcons[j]] = [gameIcons[j], gameIcons[i]];
+            }
+
+            return gameIcons;
+        }
+
+        // Dibuja el tablero en el DOM
+        function renderBoard() {
+            gameBoard.innerHTML = ''; // Limpiar el tablero
+            gameBoard.style.gridTemplateColumns = `repeat(${difficulty === 8 ? 4 : (difficulty === 12 ? 6 : 6)}, 1fr)`;
+
+            cards.forEach(card => {
+                const cardElement = document.createElement('div');
+                cardElement.classList.add('card-container');
+                cardElement.dataset.id = card.id;
+
+                cardElement.innerHTML = `
+                    <div class="card-face card-back">?</div>
+                    <div class="card-face card-front"><i class="bi ${card.icon}"></i></div>
+                `;
+
+                cardElement.addEventListener('click', flipCard);
+                gameBoard.appendChild(cardElement);
+            });
+        }
+
+        // Lógica al hacer clic en una carta
+        function flipCard() {
+            if (lockBoard) return;
+            // Evita doble click en la misma carta
+            if (this === firstCard) return;
+
+            // Voltear visualmente
+            this.classList.add('is-flipped');
+            const clickedCardData = cards.find(c => c.id == this.dataset.id);
+            clickedCardData.isFlipped = true;
+
+            if (!firstCard) {
+                // Primer carta seleccionada
+                firstCard = this;
+                return;
+            }
+
+            // Segunda carta seleccionada
+            secondCard = this;
+            attempts++;
+            attemptsCount.textContent = attempts;
+
+            checkForMatch();
+        }
+
+        // Verifica si las dos cartas volteadas son iguales
+        function checkForMatch() {
+            let isMatch = cards.find(c => c.id == firstCard.dataset.id).matchId ===
+                          cards.find(c => c.id == secondCard.dataset.id).matchId;
+
+            isMatch ? disableCards() : unflipCards();
+        }
+
+        // Si hay coincidencia
+        function disableCards() {
+            lockBoard = true;
+            matchedPairs++;
+            matchedCount.textContent = matchedPairs;
+
+            // Añadir animación de match
+            firstCard.classList.add('is-matched');
+            secondCard.classList.add('is-matched');
+
+            // Marcar en el estado interno (opcional pero limpio)
+            cards.find(c => c.id == firstCard.dataset.id).isMatched = true;
+            cards.find(c => c.id == secondCard.dataset.id).isMatched = true;
+
+            resetBoard();
+
+            // Verificar si el juego terminó
+            if (matchedPairs === difficulty) {
+                setTimeout(() => {
+                    alert(`¡Felicidades! Ganaste el juego en ${attempts} intentos.`);
+                }, 500);
+            }
+        }
+
+        // Si NO hay coincidencia
+        function unflipCards() {
+            lockBoard = true;
+
+            // Dar tiempo al usuario para ver la segunda carta
+            setTimeout(() => {
+                firstCard.classList.remove('is-flipped');
+                secondCard.classList.remove('is-flipped');
+
+                // Actualizar estado interno
+                cards.find(c => c.id == firstCard.dataset.id).isFlipped = false;
+                cards.find(c => c.id == secondCard.dataset.id).isFlipped = false;
+
+                resetBoard();
+            }, 1000); // 1 segundo para voltear de nuevo
+        }
+
+        // Resetear variables de control
+        function resetBoard() {
+            [firstCard, secondCard, lockBoard] = [null, null, false];
+        }
+
+        // 4. Inicialización y Eventos
+
+        function initGame() {
+            // Obtener el número de parejas basado en la dificultad
+            difficulty = parseInt(difficultySelect.value);
+
+            // Resetear contadores
+            attempts = 0;
+            matchedPairs = 0;
+            attemptsCount.textContent = attempts;
+            matchedCount.textContent = matchedPairs;
+            resetBoard();
+
+            // Crear y renderizar
+            cards = createCards(difficulty);
+            renderBoard();
+        }
+
+        // Eventos de usuario
+        difficultySelect.addEventListener('change', initGame);
+        restartButton.addEventListener('click', initGame);
+
+        // Iniciar el juego al cargar la página
+        initGame();
+
+    </script>
+}

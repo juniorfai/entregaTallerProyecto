@@ -1,0 +1,51 @@
+﻿@model CalendarioEventos.Models.Evento
+
+@{
+    ViewData["Title"] = "Eliminar Evento";
+}
+
+<div class="container mt-4">
+
+    <div class="alert alert-danger shadow-sm" role="alert">
+        <h4 class="alert-heading">⚠️ ¡Advertencia! Eliminación de Evento</h4>
+        <p>Está a punto de eliminar el siguiente evento. **Esta acción no se puede deshacer.**</p>
+        <hr>
+        <h3 class="mb-0">¿Está seguro que desea eliminar este evento?</h3>
+    </div>
+
+    <div class="card shadow p-4">
+
+        <h5 class="card-title fw-bold text-danger">@Model.Titulo</h5>
+
+        <dl class="row mt-3">
+            <dt class="col-sm-3">
+                Fecha y Hora
+            </dt>
+            <dd class="col-sm-9">
+                @Model.FechaHora.ToString("dd MMM yyyy HH:mm")
+            </dd>
+
+            <dt class="col-sm-3">
+                Descripción
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.Descripcion)
+            </dd>
+
+            <dt class="col-sm-3">
+                Recordatorio
+            </dt>
+            <dd class="col-sm-9">
+                @(Model.RequiereRecordatorio ? "Sí, se requiere recordatorio." : "No se requiere recordatorio.")
+            </dd>
+        </dl>
+
+        <hr />
+
+        <form asp-action="Eliminar" class="d-flex justify-content-between">
+            <input type="hidden" asp-for="Id" />
+            <input type="submit" value="Confirmar Eliminación" class="btn btn-danger btn-lg" />
+            <a asp-action="Index" class="btn btn-outline-secondary">Cancelar y Volver al Calendario</a>
+        </form>
+    </div>
+</div>

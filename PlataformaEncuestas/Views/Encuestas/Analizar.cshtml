@@ -1,0 +1,63 @@
+﻿@model PlataformaEncuestas.Models.Encuesta
+@using PlataformaEncuestas.Models
+@using System.Linq
+
+@{
+    ViewData["Title"] = "Análisis: " + Model.Titulo;
+    dynamic resultados = ViewBag.Resultados;
+}
+
+<div class="container mt-4">
+    <h1 class="text-info">📈 Análisis de Resultados: @Model.Titulo</h1>
+    <p class="lead text-muted">@Model.Descripcion</p>
+
+    <hr />
+
+    @foreach (var resultadoPregunta in resultados)
+    {
+        var pregunta = resultadoPregunta.Pregunta as Pregunta;
+        int totalRespuestas = resultadoPregunta.TotalRespuestas;
+
+        <div class="card shadow mb-5 border-info">
+            <div class="card-header bg-info text-white fw-bold fs-5">
+                @pregunta.Texto
+                <span class="badge bg-light text-info float-end">Total de respuestas: @totalRespuestas</span>
+            </div>
+
+            <div class="card-body">
+                @if (totalRespuestas == 0)
+                {
+                    <p class="text-warning">Aún no hay respuestas para esta pregunta.</p>
+                }
+                else
+                {
+                    @foreach (var resultadoOpcion in resultadoPregunta.Resultados)
+                    {
+                        string opcionTexto = resultadoOpcion.OpcionTexto;
+                        int conteo = resultadoOpcion.Conteo;
+                        double porcentaje = resultadoOpcion.Porcentaje;
+
+                        <div class="mb-3">
+                            <h6 class="mb-1 text-dark">@opcionTexto (@conteo votos)</h6>
+                            <div class="progress" style="height: 25px;">
+                                <div class="progress-bar progress-bar-striped bg-primary"
+                                     role="progressbar"
+                                     style="width: @porcentaje.ToString("N0")%"
+                                     aria-valuenow="@porcentaje.ToString("N0")"
+                                     aria-valuemin="0"
+                                     aria-valuemax="100">
+
+                                    @porcentaje.ToString("N1")%
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+            </div>
+        </div>
+    }
+
+    <div class="text-center my-4">
+        <a asp-action="Index" class="btn btn-outline-secondary">Volver al Listado</a>
+    </div>
+</div>

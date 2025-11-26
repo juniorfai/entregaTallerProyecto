@@ -1,0 +1,83 @@
+﻿@model PlataformaEncuestas.Models.EncuestaCreacionViewModel
+
+@{
+    ViewData["Title"] = "Crear Encuesta Completa";
+    // Definimos los límites que quieres (ejemplo: 5 preguntas y 4 opciones por pregunta)
+    const int MaxPreguntas = 5;
+    const int MaxOpciones = 4;
+    
+    // Inicializamos las listas en el modelo para el formulario
+    for (int i = 0; i < MaxPreguntas; i++)
+    {
+        Model.Preguntas.Add(new PreguntaCreacionViewModel());
+        for (int j = 0; j < MaxOpciones; j++)
+        {
+            Model.Preguntas[i].Opciones.Add(new OpcionCreacionViewModel());
+        }
+    }
+}
+
+<div class="container mt-4">
+    <h1 class="text-primary">Crear Nueva Encuesta Completa</h1>
+    <p class="lead text-muted">Define la encuesta, hasta @MaxPreguntas preguntas y @MaxOpciones opciones por pregunta.</p>
+    
+    <div class="card shadow p-4">
+        <form asp-controller="Encuestas" asp-action="Crear" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+            
+            <h4 class="text-info mb-3">Información General</h4>
+            <div class="mb-3">
+                <label asp-for="Titulo" class="form-label fw-bold"></label>
+                <input asp-for="Titulo" class="form-control form-control-lg" />
+                <span asp-validation-for="Titulo" class="text-danger"></span>
+            </div>
+            
+            <div class="mb-4">
+                <label asp-for="Descripcion" class="form-label fw-bold"></label>
+                <textarea asp-for="Descripcion" class="form-control" rows="2"></textarea>
+                <span asp-validation-for="Descripcion" class="text-danger"></span>
+            </div>
+            
+            <hr class="my-5" />
+
+            <h4 class="text-info mb-3">Preguntas y Opciones (@MaxPreguntas Máx.)</h4>
+            
+            @for (int i = 0; i < MaxPreguntas; i++)
+            {
+                <div class="card shadow-sm mb-4 border-light">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Pregunta #@(i + 1)</label>
+                            <input asp-for="Preguntas[i].Texto" class="form-control" placeholder="Escribe el texto de la pregunta (Opcional)" />
+                            <span asp-validation-for="Preguntas[i].Texto" class="text-danger"></span>
+                        </div>
+
+                        <label class="form-label fw-bold small text-muted">Opciones de Respuesta (@MaxOpciones Máx.)</label>
+                        <div class="row g-2">
+                            @for (int j = 0; j < MaxOpciones; j++)
+                            {
+                                <div class="col-md-3">
+                                    <input asp-for="Preguntas[i].Opciones[j].Texto" class="form-control form-control-sm" placeholder="Opción #@(j + 1)" />
+                                    <span asp-validation-for="Preguntas[i].Opciones[j].Texto" class="text-danger"></span>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+
+            <hr class="my-4" />
+            
+            <div class="d-flex justify-content-between">
+                <button type="submit" class="btn btn-primary btn-lg">
+                    <i class="bi bi-save"></i> Guardar Encuesta Completa
+                </button>
+                <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

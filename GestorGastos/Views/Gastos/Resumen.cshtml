@@ -1,0 +1,188 @@
+﻿@model GestorGastos.Models.ResumenMensual
+
+@{
+    ViewData["Title"] = "Resumen Mensual";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-12">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h1>
+                    <i class="fas fa-chart-pie text-info"></i> Resumen Mensual
+                </h1>
+                <a asp-action="Index" class="btn btn-outline-primary">
+                    <i class="fas fa-arrow-left"></i> Volver a Gastos
+                </a>
+            </div>
+
+            <!-- Filtros -->
+            <div class="card mb-4">
+                <div class="card-body">
+                    <form method="get" class="row g-3">
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Mes</label>
+                            <select name="mes" class="form-select" onchange="this.form.submit()">
+                                @foreach (var mes in ViewBag.Meses)
+                                {
+                                    <option value="@mes.Valor" selected="@(ViewBag.MesSeleccionado == mes.Valor)">@mes.Nombre</option>
+                                }
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Año</label>
+                            <select name="año" class="form-select" onchange="this.form.submit()">
+                                @foreach (int año in ViewBag.Años)
+                                {
+                                    <option value="@año" selected="@(ViewBag.AñoSeleccionado == año)">@año</option>
+                                }
+                            </select>
+                        </div>
+                        <div class="col-md-4 d-flex align-items-end">
+                            <a asp-action="Resumen" class="btn btn-outline-secondary">
+                                <i class="fas fa-sync"></i> Mes Actual
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Tarjetas de resumen -->
+            <div class="row mb-4">
+                <div class="col-md-4 mb-3">
+                    <div class="card border-danger">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-danger">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Total Gastado</h6>
+                            <h3 class="text-danger">@Model.TotalGastos.ToString("C2")</h3>
+                            <small class="text-muted">@Model.NombreMes</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card border-warning">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-warning">
+                                <i class="fas fa-calendar-day"></i>
+                            </h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Promedio Diario</h6>
+                            <h3 class="text-warning">@Model.PromedioDiario.ToString("C2")</h3>
+                            <small class="text-muted">Por día</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card border-success">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-success">
+                                <i class="fas fa-tags"></i>
+                            </h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Categorías Usadas</h6>
+                            <h3 class="text-success">@Model.GastosPorCategoria.Count</h3>
+                            <small class="text-muted">Distintas categorías</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gráfico de categorías -->
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-header bg-light">
+                            <h5 class="card-title mb-0">
+                                <i class="fas fa-chart-pie"></i> Distribución por Categoría
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            @if (Model.GastosPorCategoria.Any())
+                            {
+                                <div class="table-responsive">
+                                    <table class="table table-sm">
+                                        <thead>
+                                            <tr>
+                                                <th>Categoría</th>
+                                                <th class="text-end">Monto</th>
+                                                <th class="text-end">Porcentaje</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            @foreach (var categoria in Model.GastosPorCategoria.OrderByDescending(g => g.Value))
+                                            {
+                                                var porcentaje = Model.TotalGastos > 0 ? (categoria.Value / Model.TotalGastos) * 100 : 0;
+                                                <tr>
+                                                    <td>
+                                                        <span class="badge bg-@(GestorGastos.Models.Categorias.Todas.ContainsKey(categoria.Key) ? GestorGastos.Models.Categorias.Todas[categoria.Key] : "secondary")">
+                                                            @categoria.Key
+                                                        </span>
+                                                    </td>
+                                                    <td class="text-end fw-bold">@categoria.Value.ToString("C2")</td>
+                                                    <td class="text-end">@porcentaje.ToString("F1")%</td>
+                                                </tr>
+                                            }
+                                        </tbody>
+                                    </table>
+                                </div>
+                            }
+                            else
+                            {
+                                <div class="text-center py-4 text-muted">
+                                    <i class="fas fa-chart-pie fa-3x mb-3"></i>
+                                    <p>No hay datos para mostrar</p>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-header bg-light">
+                            <h5 class="card-title mb-0">
+                                <i class="fas fa-list"></i> Últimos Gastos del Mes
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            @if (Model.Gastos.Any())
+                            {
+                                <div class="list-group list-group-flush">
+                                    @foreach (var gasto in Model.Gastos.Take(10))
+                                    {
+                                        <div class="list-group-item d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <h6 class="mb-1">@gasto.Descripcion</h6>
+                                                <small class="text-muted">@gasto.Fecha.ToString("dd/MM/yyyy")</small>
+                                            </div>
+                                            <div class="text-end">
+                                                <span class="fw-bold text-danger">@gasto.Monto.ToString("C2")</span>
+                                                <br>
+                                                <small class="badge bg-@(GestorGastos.Models.Categorias.Todas.ContainsKey(gasto.Categoria) ? GestorGastos.Models.Categorias.Todas[gasto.Categoria] : "secondary")">
+                                                    @gasto.Categoria
+                                                </small>
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                                @if (Model.Gastos.Count > 10)
+                                {
+                                    <div class="text-center mt-3">
+                                        <small class="text-muted">Mostrando 10 de @Model.Gastos.Count gastos</small>
+                                    </div>
+                                }
+                            }
+                            else
+                            {
+                                <div class="text-center py-4 text-muted">
+                                    <i class="fas fa-receipt fa-3x mb-3"></i>
+                                    <p>No hay gastos registrados para este mes</p>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

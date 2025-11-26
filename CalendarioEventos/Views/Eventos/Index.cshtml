@@ -1,0 +1,100 @@
+﻿@model List<CalendarioEventos.Models.Evento>
+
+@{
+    ViewData["Title"] = "Calendario de Eventos";
+}
+
+@section Scripts {
+    <script>
+        // Función para verificar y mostrar recordatorios
+        function checkReminders() {
+            const now = new Date();
+            const oneHour = 60 * 60 * 1000; // 1 hora en milisegundos
+
+            let reminderCount = 0;
+
+            // Iterar sobre cada tarjeta de evento
+            document.querySelectorAll('.event-card').forEach(card => {
+                const eventTime = new Date(card.dataset.fechahora);
+                const requiresReminder = card.dataset.recordatorio === 'True';
+
+                // Si el evento ya pasó, lo atenuamos
+                if (eventTime < now) {
+                    card.classList.add('bg-light', 'text-muted');
+                    return;
+                }
+
+                // Verificar si el recordatorio está activo y si el evento es en la próxima hora
+                const timeDifference = eventTime - now;
+                if (requiresReminder && timeDifference > 0 && timeDifference <= oneHour) {
+                    card.classList.add('border-danger', 'shadow-lg');
+                    card.querySelector('.card-header').classList.remove('bg-primary');
+                    card.querySelector('.card-header').classList.add('bg-danger', 'text-white');
+                    reminderCount++;
+                }
+            });
+
+            if (reminderCount > 0) {
+                alert(`🔔 ¡Tienes ${reminderCount} evento(s) importantes que comienzan en menos de 1 hora!`);
+            }
+        }
+
+        // Ejecutar la verificación al cargar y luego cada 30 segundos
+        document.addEventListener('DOMContentLoaded', checkReminders);
+        setInterval(checkReminders, 30000);
+    </script>
+}
+
+<div class="container mt-4">
+    <h1 class="display-4 mb-4">Calendario de Eventos 🗓️</h1>
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h4>Próximos Eventos</h4>
+        <a asp-action="Crear" class="btn btn-success btn-lg">
+            <i class="bi bi-calendar-plus-fill"></i> Crear Nuevo Evento
+        </a>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        @if (Model == null || !Model.Any())
+        {
+            <div class="col-12">
+                <div class="alert alert-info">No hay eventos programados. ¡Crea uno!</div>
+            </div>
+        }
+        else
+        {
+            @foreach (var evento in Model)
+            {
+                // Tarjeta de evento: usamos data-atributos para el script de recordatorio
+                <div class="col">
+                    <div class="card event-card h-100 shadow-sm border-primary"
+                         data-fechahora="@evento.FechaHora.ToString("yyyy-MM-dd HH:mm:ss")"
+                         data-recordatorio="@evento.RequiereRecordatorio">
+
+                        <div class="card-header bg-primary text-white fw-bold">
+                            @if (evento.RequiereRecordatorio)
+                            {
+                                <i class="bi bi-bell-fill me-2"></i>
+                            }
+                            @evento.Titulo
+                        </div>
+
+                        <div class="card-body">
+                            <h5 class="card-title text-muted">
+                                <i class="bi bi-clock-fill me-1"></i>
+                                @evento.FechaHora.ToString("dd MMM yyyy HH:mm")
+                            </h5>
+                            <p class="card-text">@evento.Descripcion</p>
+                        </div>
+
+                        <div class="card-footer d-flex justify-content-between">
+                            <a asp-action="Editar" asp-route-id="@evento.Id" class="btn btn-sm btn-outline-warning">Editar</a>
+                            <a asp-action="Eliminar" asp-route-id="@evento.Id" class="btn btn-sm btn-outline-danger">Eliminar</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+    </div>
+</div>

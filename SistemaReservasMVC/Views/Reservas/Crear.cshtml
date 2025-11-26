@@ -1,0 +1,11 @@
+﻿<h2>Confirmar Reserva</h2>
+
+<form method="post">
+    <label>Nombre del usuario:</label>
+    <input type="text" name="nombreUsuario" required />
+
+    <input type="hidden" name="servicioId" value="@ViewBag.ServicioId" />
+    <input type="hidden" name="fecha" value="@ViewBag.Fecha" />
+
+    <button type="submit">Reservar</button>
+</form>

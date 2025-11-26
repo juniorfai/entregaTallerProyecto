@@ -1,0 +1,13 @@
+﻿@model List<SistemaReservasMVC.Models.Servicio>
+
+<h2>Servicios Disponibles</h2>
+
+<ul>
+    @foreach (var s in Model)
+    {
+        <li>
+            @s.Nombre —
+            <a href="/Reservas/Disponibilidad/@s.Id">Ver disponibilidad</a>
+        </li>
+    }
+</ul>
