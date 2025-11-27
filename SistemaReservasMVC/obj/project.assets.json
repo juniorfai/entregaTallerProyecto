@@ -8,23 +8,23 @@
     "net8.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Laura Daniela\\.nuget\\packages\\": {},
+    "C:\\Users\\Junior\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\SistemaReservasMVC.csproj",
+      "projectUniqueName": "C:\\Users\\Junior\\Documents\\TallerEntrega\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\SistemaReservasMVC.csproj",
       "projectName": "SistemaReservasMVC",
-      "projectPath": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\SistemaReservasMVC.csproj",
-      "packagesPath": "C:\\Users\\Laura Daniela\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\obj\\",
+      "projectPath": "C:\\Users\\Junior\\Documents\\TallerEntrega\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\SistemaReservasMVC.csproj",
+      "packagesPath": "C:\\Users\\Junior\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Junior\\Documents\\TallerEntrega\\TallerEntrega\\TallerEntrega\\SistemaReservasMVC\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Laura Daniela\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Junior\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -75,7 +75,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

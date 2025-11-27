@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\PlataformaRecetas.csproj": {}
+    "C:\\Users\\Junior\\Documents\\TallerEntrega\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\PlataformaRecetas.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\PlataformaRecetas.csproj": {
+    "C:\\Users\\Junior\\Documents\\TallerEntrega\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\PlataformaRecetas.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\PlataformaRecetas.csproj",
+        "projectUniqueName": "C:\\Users\\Junior\\Documents\\TallerEntrega\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\PlataformaRecetas.csproj",
         "projectName": "PlataformaRecetas",
-        "projectPath": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\PlataformaRecetas.csproj",
-        "packagesPath": "C:\\Users\\Laura Daniela\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Laura Daniela\\Downloads\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\obj\\",
+        "projectPath": "C:\\Users\\Junior\\Documents\\TallerEntrega\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\PlataformaRecetas.csproj",
+        "packagesPath": "C:\\Users\\Junior\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Junior\\Documents\\TallerEntrega\\TallerEntrega\\TallerEntrega\\PlataformaRecetas\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Laura Daniela\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Junior\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -68,7 +68,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
